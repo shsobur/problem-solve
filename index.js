@@ -1,7 +1,6 @@
 // *JavaScript Problem-Solving Task__
 
 //01.  Reverse a String__
-
 const reversString = (str) => {
   if (typeof str !== "string") {
     return "Invalid input";
@@ -17,7 +16,6 @@ const reversString = (str) => {
 };
 
 //02.  Count Vowels in a String__
-
 const vowels = (value) => {
   if (typeof value !== "string") {
     return "Invalid input";
@@ -36,7 +34,6 @@ const vowels = (value) => {
 };
 
 //03. Check for Palindrome__
-
 const palindrome = (value) => {
   if (typeof value !== "string") {
     return "Invalid input";
@@ -56,7 +53,6 @@ const palindrome = (value) => {
 };
 
 // 04. Find the Maximum Number__
-
 const maxNumber = (value) => {
   if (!Array.isArray(value)) {
     return "Invalid input";
@@ -74,7 +70,6 @@ const maxNumber = (value) => {
 };
 
 // 05. Find the Maximum Number__
-
 const removeDuplicates = (value) => {
   if (!Array.isArray(value)) {
     return "Invalid input";
@@ -100,7 +95,6 @@ const removeDuplicates = (value) => {
 };
 
 // 06. Sum of All Numbers in an Array__
-
 const sumOfNumbers = (value) => {
   if (!Array.isArray(value)) {
     return "Invalid input";
@@ -120,7 +114,6 @@ const sumOfNumbers = (value) => {
 };
 
 // 07. Find Even Numbers in an Array__
-
 const evenNumberChecker = (value) => {
   if (!Array.isArray(value)) {
     return "Invalid input";
@@ -142,7 +135,6 @@ const evenNumberChecker = (value) => {
 };
 
 // 08. Capitalize First Letter of Each Word__
-
 const UpperFirstLetter = (str) => {
   if (typeof str !== "string") {
     return "Invalid input";
@@ -159,7 +151,6 @@ const UpperFirstLetter = (str) => {
 };
 
 // 09. Find the Factorial of a Number__
-
 const factorial = (num) => {
   if (typeof num !== "number") {
     return "Invalid input";
@@ -175,7 +166,6 @@ const factorial = (num) => {
 };
 
 // 10. PingPong Challenge__
-
 const pingPong = () => {
   let result = [];
 
