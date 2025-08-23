@@ -87,15 +87,58 @@ const removeDuplicates = (value) => {
       newArray.push(item);
     }
 
-    if(typeof item === "string") {
-      let lowerWord = item.toLowerCase()
+    if (typeof item === "string") {
+      let lowerWord = item.toLowerCase();
 
-      if(!newArray.includes(lowerWord)) {
+      if (!newArray.includes(lowerWord)) {
         newArray.push(lowerWord);
       }
-      
     }
   }
 
   return newArray;
 };
+
+// 06. Sum of All Numbers in an Array__
+
+const sumOfNumbers = (value) => {
+  if (!Array.isArray(value)) {
+    return "Invalid input";
+  }
+
+  let sum = 0;
+
+  for (let num of value) {
+    if (typeof num !== "number") {
+      return `Invalid input => "${num}" is not a number`;
+    }
+
+    sum += num;
+  }
+
+  return sum;
+};
+
+// 07. Find Even Numbers in an Array__
+
+const evenNumberChecker = (value) => {
+  if (!Array.isArray(value)) {
+    return "Invalid input";
+  }
+
+  let evenNumber = [];
+
+  for (let num of value) {
+    if (typeof num !== "number") {
+      return `Invalid input => "${num}" is not a number`;
+    }
+
+    if (num % 2 === 0) {
+      evenNumber.push(num);
+    }
+  }
+
+  return evenNumber;
+};
+
+console.log(evenNumberChecker([1, 2, 3, 4, 5, 6, 7, 8, 9]));
