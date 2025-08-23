@@ -157,3 +157,45 @@ const UpperFirstLetter = (str) => {
 
   return upperWord;
 };
+
+// 09. Find the Factorial of a Number__
+
+const factorial = (num) => {
+  if (typeof num !== "number") {
+    return "Invalid input";
+  }
+
+  let factorialNumber = num;
+
+  for (let i = 1; i < num; i++) {
+    factorialNumber *= i;
+  }
+
+  return factorialNumber;
+};
+
+// 10. PingPong Challenge__
+
+const pingPong = () => {
+  let result = [];
+
+  for (let i = 1; i <= 20; i++) {
+    if (i % 3 === 0 && i % 5 === 0) {
+      result.push("PingPong");
+    }
+
+    if (i % 3 === 0) {
+      result.push("Ping");
+    }
+
+    if (i % 5 === 0) {
+      result.push("Pong");
+    }
+
+    if (i % 3 !== 0 && i % 5 !== 0) {
+      result.push(i);
+    }
+  }
+
+  return result;
+};
