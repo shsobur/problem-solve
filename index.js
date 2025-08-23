@@ -79,6 +79,23 @@ const removeDuplicates = (value) => {
   if (!Array.isArray(value)) {
     return "Invalid input";
   }
-};
 
-removeDuplicates();
+  let newArray = [];
+
+  for (let item of value) {
+    if (typeof item !== "string" && !newArray.includes(item)) {
+      newArray.push(item);
+    }
+
+    if(typeof item === "string") {
+      let lowerWord = item.toLowerCase()
+
+      if(!newArray.includes(lowerWord)) {
+        newArray.push(lowerWord);
+      }
+      
+    }
+  }
+
+  return newArray;
+};
