@@ -1,1 +1,84 @@
 // *JavaScript Problem-Solving Task__
+
+//01.  Reverse a String__
+
+const reversString = (str) => {
+  if (typeof str !== "string") {
+    return "Invalid input";
+  }
+
+  let reversWord = "";
+
+  for (let i = str.length - 1; i >= 0; i--) {
+    reversWord += str[i];
+  }
+
+  return reversWord;
+};
+
+//02.  Count Vowels in a String__
+
+const vowels = (value) => {
+  if (typeof value !== "string") {
+    return "Invalid input";
+  }
+
+  const checkList = ["a", "e", "i", "o", "u"];
+  let totalVowels = 0;
+
+  for (let letter of value.toLowerCase()) {
+    if (checkList.includes(letter)) {
+      totalVowels += 1;
+    }
+  }
+
+  return totalVowels;
+};
+
+//03. Check for Palindrome__
+
+const palindrome = (value) => {
+  if (typeof value !== "string") {
+    return "Invalid input";
+  }
+
+  let palindromeWord = "";
+
+  for (let i = value.length - 1; i >= 0; i--) {
+    palindromeWord += value[i];
+  }
+
+  if (palindromeWord.toLowerCase() === value.toLowerCase()) {
+    return true;
+  } else {
+    return false;
+  }
+};
+
+// 04. Find the Maximum Number__
+
+const maxNumber = (value) => {
+  if (!Array.isArray(value)) {
+    return "Invalid input";
+  }
+
+  let maxNum = value[0];
+
+  for (let num of value) {
+    if (num > maxNum) {
+      maxNum = num;
+    }
+  }
+
+  return maxNum;
+};
+
+// 05. Find the Maximum Number__
+
+const removeDuplicates = (value) => {
+  if (!Array.isArray(value)) {
+    return "Invalid input";
+  }
+};
+
+removeDuplicates();
