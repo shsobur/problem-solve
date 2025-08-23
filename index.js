@@ -141,4 +141,19 @@ const evenNumberChecker = (value) => {
   return evenNumber;
 };
 
-console.log(evenNumberChecker([1, 2, 3, 4, 5, 6, 7, 8, 9]));
+// 08. Capitalize First Letter of Each Word__
+
+const UpperFirstLetter = (str) => {
+  if (typeof str !== "string") {
+    return "Invalid input";
+  }
+
+  let upperWord = "";
+
+  const firstLetter = str[0].toUpperCase();
+  const lastLetter = str.slice(1);
+
+  upperWord = firstLetter + lastLetter;
+
+  return upperWord;
+};
